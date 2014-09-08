@@ -16,7 +16,7 @@ License — GPLv2 or any later.
 
 ## Short user manual
 
-![Palette editor GUI](/palette/colors-palette-gui7.png)
+![Palette editor GUI](http://gitit.home.iportnov.ru/palette/colors-palette-gui7.png)
 
 ### Common usage tecniques
 
@@ -65,3 +65,9 @@ From left to right:
 * Increase/decrease saturation (HSV) of all colors in palette.
 * Rotate all colors clockwise/counterclockwise.
 * Increase/decrease contrast: make light colors lighter, dark colors darker; or vice-versa.
+
+### Downloading palettes from Colorlovers.com
+
+If `python-colourlovers` package is installed, then downloading palettes from http://colorlovers.com by using their API is available. General view of download dialog:
+
+![Download dialog](http://gitit.home.iportnov.ru/palette/colorlovers-download.png)
