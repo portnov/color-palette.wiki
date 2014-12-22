@@ -45,7 +45,7 @@ For colors mixing, several color models are supported:
 * LCh
 * Lab.
 
-[[Color mixing modes preview]]
+[[Color mixing models preview]]
 
 Colors in palette, which are marked with small circle in corner, are explicitly defined by user; other are generated automatically. You can put color into palette by drag-n-dropping it from somewhere. To mark color as user-defined or unmark it, click with right mouse button on it. You can drag-n-drop colors in palette, or from palette, or to/from other applications, such as MyPaint or Krita.
 
