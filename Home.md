@@ -73,3 +73,11 @@ From left to right:
 If `python-colourlovers` package is installed, then downloading palettes from http://colorlovers.com by using their API is available. General view of download dialog:
 
 ![Download dialog](http://gitit.home.iportnov.ru/palette/colorlovers-download.png)
+
+Please note: In most cases, content of colorlovers.com is available under terms of CC BY-NC-SA 3.0 license, but there are exceptions. 
+
+In top part of dialog, you specify which palettes you want to find: new, with top rating or random (in last case you will always get 1 palette). You can also specify filter by color hue, keywords, author username. When filter is specified, press the Query button. In table in middle part of dialog you will get a list of palettes. When palette is selected in the table, a preview and short description of it is displayed at the right of the table.
+
+To load palette, press one of buttons:
+* Load — replace current palette with selected one.
+* To scratchpad — add colors from selected palette to Scratchpad.
