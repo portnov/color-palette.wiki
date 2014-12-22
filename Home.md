@@ -16,7 +16,7 @@ License — GPLv2 or any later.
 
 ## Short user manual
 
-![Palette editor GUI](http://gitit.home.iportnov.ru/palette/colors-palette-gui7.png)
+![Palette editor GUI](http://gitit.home.iportnov.ru/palette/colors-palette-gui8.png)
 
 ### Common usage tecniques
 
@@ -26,6 +26,7 @@ License — GPLv2 or any later.
   - Shift+Scroll to change lightness.
   - Ctrl+Scroll to change color hue.
 * Right mouse click on slot clears that slot.
+* Main areas are dock widgets, so you can move, resize, dock or undock them.
 
 ### Palette
 
