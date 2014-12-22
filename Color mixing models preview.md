@@ -2,18 +2,22 @@ This page shows different palettes (all 5x5) that might be mixed from only four 
 
 # RGB
 ![RGB](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/rgb.png)
+
 As you can see, 50% blue + 50% yellow is gray.
 
 # RYB
 ![RYB](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/ryb.png)
+
 As you can see, 50% blue + 50% yellow is somewhat greenish, as in traditional painting.
 
 # HCY
 ![HCY](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/hcy.png)
+
 This model tries to preserve saturation (crhoma) in terms of HCY color model.
 
 # HCY desaturated
 ![HCY desaturated](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/hcy_desaturated.png)
+
 This model reduces chroma to get more realistic mixing (more like real-life paints mixing).
 
 # HLS
@@ -27,6 +31,7 @@ This model reduces chroma to get more realistic mixing (more like real-life pain
 
 # CMY
 ![CMY](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/cmy.png)
+
 Imitates "substractive" mixing of paints on paper, when mixing of relatively light colors gives more dark color, because more pigment is used.
 
 # CMYK
