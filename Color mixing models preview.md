@@ -1,3 +1,5 @@
+This page shows different palettes (all 5x5) that might be mixed from only four colors (pure yellow, pure blue, black and white) by using this tool with different color mixing models.
+
 # RGB
 ![RGB](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/Mixing%20Models/rgb.png)
 
