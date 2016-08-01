@@ -16,7 +16,7 @@ License — GPLv2 or any later.
 
 ## Short user manual
 
-![Palette editor GUI](http://gallery.home.iportnov.ru/image/Screens/Palette%20Editor/colors-palette-gui8.png)
+![Palette editor GUI](https://cloud.githubusercontent.com/assets/284644/17302370/b66e517a-583d-11e6-9279-f60216b13738.png)
 
 ### Common usage tecniques
 
