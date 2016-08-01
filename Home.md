@@ -73,7 +73,7 @@ From left to right:
 
 If `python-colourlovers` package is installed, then downloading palettes from http://colorlovers.com by using their API is available. General view of download dialog:
 
-![Download dialog](http://gitit.home.iportnov.ru/palette/colorlovers-download.png)
+![Download dialog](https://cloud.githubusercontent.com/assets/284644/17301598/ad361100-5839-11e6-8a3e-5854f7f6cf7c.png)
 
 Please note: In most cases, content of colorlovers.com is available under terms of CC BY-NC-SA 3.0 license, but there are exceptions. 
 
