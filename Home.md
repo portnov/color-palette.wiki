@@ -59,8 +59,9 @@ The "Pick" button allows you to select color from anywhere on the screen. To use
 * Click "Pick" button. Text on the button will change to "Click and drag to pick a color". Mouse cursor will take "Cross" shape.
 * Click in the area on screen where you want to pick color from. When you release the mouse button the color will be selected.
 * You can drag mouse cursor while holding mouse button. While you are dragging cursor with mouse button held down, the picker button will show you currently selected color and zoomed screen area which is currently under cursor. Note that:
-** Picked color is averaged from 9x9 px screen area under cursor.
-** While you are holding mouse button, color is averaged between areas you passed. For example, if you press mouse button over red area on screen, then move it to yellow area, then release the button, you will actually pick some shade of orange.
+
+    * Picked color is averaged from 9x9 px screen area under cursor.
+    * While you are holding mouse button, color is averaged between areas you passed. For example, if you press mouse button over red area on screen, then move it to yellow area, then release the button, you will actually pick some shade of orange.
 
 ![Color picker button while you are moving cursor with button presed](https://cloud.githubusercontent.com/assets/284644/17409640/edb3bf8e-5a91-11e6-902d-0fc07f606bd4.png)
 
