@@ -83,6 +83,7 @@ From left to right:
 * Increase/decrease saturation (HSV) of all colors in palette.
 * Rotate all colors clockwise/counterclockwise.
 * Increase/decrease contrast: make light colors lighter, dark colors darker; or vice-versa.
+* Sort colors: colors in palette can be sorted by hue, saturation or value (HSV model). This operation moves colors between user-defined slots. Other slots are recalculated accordingly.
 
 ### Downloading palettes from Colorlovers.com
 
