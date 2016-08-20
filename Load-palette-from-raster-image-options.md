@@ -18,7 +18,8 @@ With "Load 9 most different colors and mix them" option you will have this palet
 ![9 most different colors](https://cloud.githubusercontent.com/assets/284644/17832654/e6683f6c-6729-11e6-880e-34b6206a5281.png)
 
 # Loading table of colors
-Let's say you have the following table of colors (it may be photo, or scan, or synthesized image, or anything else):
+Let's say you have the following table of colors (it may be photo, or scan, or synthesized image, or advertising table of colors from paints manufacturer):
+
 ![Source table of colors](https://cloud.githubusercontent.com/assets/284644/17833011/6718f534-6734-11e6-8c03-a1246a53ed9f.jpg)
 
 If you load it into palette_editor with the following options:
