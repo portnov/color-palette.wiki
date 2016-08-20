@@ -15,5 +15,7 @@ With "Load 9 most used colors and mix them" option you will have this palette:
 
 # 9 most different colors
 With "Load 9 most different colors and mix them" option you will have this palette:
-![9 most different colors](https://cloud.githubusercontent.com/assets/284644/17832648/c81fc28c-6729-11e6-8f1a-ff6292cb1052.png)
+![9 most different colors](https://cloud.githubusercontent.com/assets/284644/17832654/e6683f6c-6729-11e6-880e-34b6206a5281.png)
+
+
 
