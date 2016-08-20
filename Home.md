@@ -52,6 +52,21 @@ Colors in palette, which are marked with small circle in corner, are explicitly 
 
 Palette can work in two modes: "locked" and "edit mode". Modes are toggled by button in the toolbar. In locked mode, you can only select colors from palette. In edit mode, you can also change colors, add or remove rows or columns. Two modes are designed to avoid accidential changes in palette.
 
+Palettes can be saved or loaded from different formats. Currently supported are:
+
+- Gimp palettes (gpl) - read and write
+- XML palettes from old MyPaint implementation - read only
+- XML palettes from paletton.com - read only
+- CSS files - read and write. NB: when saving CSS, only colors are saved,
+      other rules are not.
+- Scribus XML color swatches files - read and write. It reads RGB and CMYK 
+      values, but writes only RGB.
+- SVG files - read and write. When saving, an image of table with square
+      swatches is saved.
+- Raster images (JPEG, PNG etc). Most used colors are extracted from image
+      by using simplified cluster-analysis algorithm. When saving, an image of
+table with square swatches is saved.
+
 ### Color picker
 
 The "Pick" button allows you to select color from anywhere on the screen. To use the color picker tool:
