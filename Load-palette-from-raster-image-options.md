@@ -22,8 +22,10 @@ Let's say you have the following table of colors (it may be photo, or scan, or s
 ![Source table of colors](https://cloud.githubusercontent.com/assets/284644/17833011/6718f534-6734-11e6-8c03-a1246a53ed9f.jpg)
 
 If you load it into palette_editor with the following options:
+
 ![open dialog](https://cloud.githubusercontent.com/assets/284644/17833014/758ed9bc-6734-11e6-9a7d-5552bcbb1e76.png)
 
 you will have the following palette:
+
 ![Resulting palette](https://cloud.githubusercontent.com/assets/284644/17833018/7f3fc1ba-6734-11e6-8ff5-dbf80977ed12.png)
 
