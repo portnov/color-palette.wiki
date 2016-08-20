@@ -69,7 +69,8 @@ Left area shows currently selected color, and right area shows zoomed area under
 
 ### Scratchpad
 
-Just seven slots to store colors temporarly, to use them later in palette or somewhere else. "Shades" button puts first five colors from scratchpad to swatches on right, and generates shades for them according to current settings.
+Just several slots to store colors temporarly, to use them later in palette or somewhere else. "Shades" button puts first five colors from scratchpad to swatches on right, and generates shades for them according to current settings.
+Size of slots can be changed by dragging the edge between them. Right-click on slot to remove the color from scratchpad.
 
 #### Palette toolbar
 
