@@ -70,6 +70,8 @@ table with square swatches is saved. When opening a raster image, several option
     * Load 49 most common colors from image
     *  Read table of colors (something like [this](https://cloud.githubusercontent.com/assets/284644/17830057/c861879a-66e2-11e6-906e-efcbcc4a6d7e.jpg) ).
 
+See also [[Load palette from raster image options]] for examples.
+
 ### Color picker
 
 The "Pick" button allows you to select color from anywhere on the screen. To use the color picker tool:
