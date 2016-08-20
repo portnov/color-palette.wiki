@@ -63,9 +63,12 @@ Palettes can be saved or loaded from different formats. Currently supported are:
       values, but writes only RGB.
 - SVG files - read and write. When saving, an image of table with square
       swatches is saved.
-- Raster images (JPEG, PNG etc). Most used colors are extracted from image
-      by using simplified cluster-analysis algorithm. When saving, an image of
-table with square swatches is saved.
+- Raster images (JPEG, PNG etc). When saving, an image of
+table with square swatches is saved. When opening a raster image, several options are available:
+    * Load 9 most different colors from image and mix them
+    * Load 9 most common colors from image and mix them
+    * Load 49 most common colors from image
+    *  Read table of colors (something like [this](https://cloud.githubusercontent.com/assets/284644/17830057/c861879a-66e2-11e6-906e-efcbcc4a6d7e.jpg) ).
 
 ### Color picker
 
