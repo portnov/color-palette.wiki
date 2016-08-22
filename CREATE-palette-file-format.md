@@ -1,8 +1,8 @@
 For generic, free and standard(-ish) file format to store color palettes, it is suggested to use format developed in CREATE, with the following extensions:
 
-* To group colors, <group> tag can be used. Such tags can be nested.
-* To name the groups, a <label> tag can be used, similar to CREATE's suggestion for colors.
-* For colors which were defined by user (not automatically generated), "<meta name="user_chosen">True</meta>" tag is added into <color> tag.
+* To group colors, `<group>` tag can be used. Such tags can be nested.
+* To name the groups, a `<label>` tag can be used, similar to CREATE's suggestion for colors.
+* For colors which were defined by user (not automatically generated), `<meta name="user_chosen">True</meta>` tag is added into <color> tag.
 
 The following is a backup from old wiki at create.freedesktop.org.
 
