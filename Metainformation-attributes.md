@@ -10,10 +10,11 @@
 
 # Color metainformation attributes
 
-| Attribute | Description                                  | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
-|-----------|----------------------------------------------|------|-------------|-----------|-----------|
-| Name      | Primary color name                           | RW   | RW          | R         | R         |
-| Author    | Color author                                 | RW   | -           | -         | -         |
-| Spot      | "1" for spot colors                          | RW   | RW          | R         | -         |
-| Global    | ?                                            | RW   | -           | R         | -         |
-| Register  | "1" for registration mark colors             | RW   | RW          | -         | -         |
+| Attribute | Description                     | CREATE XML | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
+|-----------|---------------------------------|------------|------|-------------|-----------|-----------|
+| Name      | Primary color name              | RW         | RW   | RW          | R         | R         |
+| Author    | Color author                    | RW         | RW   | -           | -         | -         |
+| Spot      | "1" for spot colors             | RW         | RW   | RW          | R         | -         |
+| Global    | ?                               | RW         | RW   | -           | R         | -         |
+| Register  | "1" for registration mark colors | RW        | RW   | RW          | -         | -         |
+| Any other |                                 | RW         | RW   | -           | -         | -         |
