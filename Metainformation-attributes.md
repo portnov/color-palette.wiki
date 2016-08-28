@@ -1,12 +1,12 @@
 # Palette metainformation attributes
 
-| Attribute | Description                                    | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
-|-----------|------------------------------------------------|------|-------------|-----------|-----------|
-| Name      | Primary palette name                           | RW   | RW          | -         | -       |
-| Author    | Palette author                                 | RW   | -           | -         | -       |
-| SourceFormat | Name of file format from which palette was loaded | RW | R |R | R |
-| Version   | Version of palette file or format              | RW   | -           | R         | R       |
-| Any other |                                                | RW   | -           | -         | -       |
+| Attribute | Description                    | CREATE XML | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
+|-----------|--------------------------------|------------|------|-------------|-----------|-----------|
+| Name      | Primary palette name           | RW         | RW   | RW          | -         | -       |
+| Author    | Palette author                 | RW         | RW   | -           | -         | -       |
+| SourceFormat | Name of file format from which palette was loaded | RW | RW | R |R | R |
+| Version   | Version of palette file or format | RW      | RW   | -           | R         | R       |
+| Any other |                                   | RW      | RW   | -           | -         | -       |
 
 # Color metainformation attributes
 
