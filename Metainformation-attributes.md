@@ -1,3 +1,5 @@
+This page describes attributes which are read and saved by default. You can always add any other attributes, but not all supported file formats support saving arbitrary attributes.
+
 # Palette metainformation attributes
 
 | Attribute | Description                    | CREATE XML | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
