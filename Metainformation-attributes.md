@@ -14,9 +14,9 @@ This page describes attributes which are read and saved by default. You can alwa
 
 | Attribute | Description                     | CREATE XML | .gpl | Scribus XML | Adobe ASE | Adobe ACO |
 |-----------|---------------------------------|------------|------|-------------|-----------|-----------|
-| Name      | Primary color name              | RW         | RW   | RW          | R         | R         |
+| Name      | Primary color name              | RW         | RW   | RW          | RW        | R         |
 | Author    | Color author                    | RW         | RW   | -           | -         | -         |
-| Spot      | "1" for spot colors             | RW         | RW   | RW          | R         | -         |
-| Global    | ?                               | RW         | RW   | -           | R         | -         |
+| Spot      | "1" for spot colors             | RW         | RW   | RW          | RW        | -         |
+| Global    | ?                               | RW         | RW   | -           | RW        | -         |
 | Register  | "1" for registration mark colors | RW        | RW   | RW          | -         | -         |
 | Any other |                                 | RW         | RW   | -           | -         | -         |
