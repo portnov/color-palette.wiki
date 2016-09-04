@@ -6,7 +6,7 @@ Context menu can include the following options:
 
 * Clear. Remove color from widget. Available for color swatches and scratchpad.
 * Toggle mark. Toggle user-defined/automatically generated mark on palette slot. Available only for palette.
-* Edit color metainformation. Open dialog to edit metainformation about selected color (name, author, etc). Available only for palette.
+* Edit color metainformation. Open dialog to edit metainformation about selected color (name, author, etc). Available only for palette, when it is not locked.
 * Copy color. Copy color to clipboard.
 * Paste color. Paste color from clipboard. Not available for palette when it is locked.
 * Copy hexadecimal representation. Copy hexadecimal representation of selected color to clipboard (for example, #00aabb).
