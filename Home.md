@@ -26,7 +26,10 @@ License — GPLv2 or any later.
   - Shift+Scroll to change lightness.
   - Ctrl+Scroll to change color hue.
 * Right mouse click on slot clears that slot.
+* [[Context menu]] on color widgets is by default disabled, but can be enabled in preferences dialog.
 * Main areas are dock widgets, so you can move, resize, dock or undock them.
+
+Mouse buttons used for different actions re configurable. See also [[Preferences]].
 
 ### Palette
 
@@ -55,7 +58,7 @@ Palette can work in two modes: "locked" and "edit mode". Modes are toggled by bu
 Palettes can be saved or loaded from different formats. Currently supported are:
 
 - Gimp palettes (gpl) - read and write
-- XML palettes from old MyPaint implementation - read only
+- XML palettes in CREATE format (from old MyPaint implementation) - read and write
 - XML palettes from paletton.com - read only
 - CSS files - read and write. NB: when saving CSS, only colors are saved,
       other rules are not.
@@ -63,6 +66,8 @@ Palettes can be saved or loaded from different formats. Currently supported are:
       values, but writes only RGB.
 - SVG files - read and write. When saving, an image of table with square
       swatches is saved.
+* Adobe ASE files - read and write.
+* Adobe ACO files - read only.
 - Raster images (JPEG, PNG etc). When saving, an image of
 table with square swatches is saved. When opening a raster image, several options are available:
     * Load 9 most different colors from image and mix them
@@ -76,12 +81,12 @@ See also [[Load palette from raster image options]] for examples.
 
 The "Pick" button allows you to select color from anywhere on the screen. To use the color picker tool:
 
-* Click "Pick" button. Text on the button will change to "Click and drag to pick a color". Mouse cursor will take "Cross" shape.
+* Click "Pick" button. Text on the button will change to "Click and drag to pick a color". Mouse cursor will change shape to indicate area from which you will pick color.
 * Click in the area on screen where you want to pick color from. When you release the mouse button the color will be selected.
 * You can drag mouse cursor while holding mouse button. While you are dragging cursor with mouse button held down, the picker button will show you currently selected color and zoomed screen area which is currently under cursor. Note that:
 
-    * Picked color is averaged from 9x9 px screen area under cursor.
-    * While you are holding mouse button, color is averaged between areas you passed. For example, if you press mouse button over red area on screen, then move it to yellow area, then release the button, you will actually pick some shade of orange.
+    * Picked color is averaged from 9x9 px (configurable) screen area under cursor.
+    * While you are holding mouse button, color is averaged (or not - configurable) between areas you passed. For example, if you press mouse button over red area on screen, then move it to yellow area, then release the button, you will actually pick some shade of orange.
 
 ![Color picker button while you are moving cursor with button presed](https://cloud.githubusercontent.com/assets/284644/17409640/edb3bf8e-5a91-11e6-902d-0fc07f606bd4.png)
 
